@@ -1,7 +1,5 @@
 # Bài 10 · Hàng chờ đơn GrabFood
 
-Bản tham khảo có hỗ trợ AI dành cho việc ôn tập. Đề yêu cầu bài nộp ở mức AI-0.
-
 ## 1. Đầu vào và đầu ra
 
 | Thao tác | Đầu vào | Kết quả và trường hợp biên |
